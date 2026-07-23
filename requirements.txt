@@ -1,0 +1,9 @@
+streamlit>=1.36
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography
+pandas>=2.0
+plotly>=5.20
+ollama>=0.4
+python-dotenv
+sqlparse
