@@ -2,11 +2,9 @@
 
 Ask a question in plain English, get back a working MySQL query, its results, and a chart — no SQL required.
 
-## Screenshots
+## Screenshot
 
-| Connect | Generate SQL | Results |
-|---|---|---|
-| ![Database connection](screenshots/1-connection.png) | ![AI SQL generation](screenshots/2-generator.png) | ![Query results](screenshots/3-results.png) |
+![AI SQL generation](screenshots/ai-sql-generator.png)
 
 ## How it works
 
